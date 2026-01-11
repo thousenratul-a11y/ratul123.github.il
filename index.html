@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nangal Bhanga Bisu 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body style="font-family:Arial; text-align:center; background:#f9f9f9; padding:15px;">
+
+  <h1>🎉 Nangal Bhanga Bisu 2026 🎉</h1>
+  <p><b>You are cordially invited</b></p>
+
+  <hr>
+
+  <h2>👤 Chief Guest</h2>
+  <p><b>Mukteshwar Kemprai</b></p>
+
+  <h2>🌟 Guest of Honour</h2>
+  <p><b>Kushal Kharikap</b></p>
+
+  <hr>
+
+  <h2>📍 Venue Location</h2>
+  <a href="https://maps.google.com/?q=Nangal+Bhanga+Bisu" target="_blank">
+    👉 Click here to open Google Map
+  </a>
+
+  <hr>
+
+  <h2>🧮 Attendance Counter</h2>
+  <p id="count">Loading attendance...</p>
+
+  <script>
+    fetch("https://api.countapi.xyz/hit/nangal-bhanga-bisu/entry")
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("count").innerHTML =
+          "<b>Total Visitors:</b> " + data.value;
+      });
+  </script>
+
+  <hr>
+
+  <h2>💳 Support / Contribution (UPI)</h2>
+  <p>Scan or click to pay</p>
+
+  <a href="upi://pay?pa=yourupi@upi&pn=Bisu%202026&cu=INR">
+    👉 Pay via UPI
+  </a>
+
+  <p style="font-size:13px; color:gray;">
+    (PhonePe / Google Pay / Paytm supported)
+  </p>
+
+  <hr>
+
+  <p>🙏 Thank you for joining us 🙏</p>
+  <p><b>Happy Bisu 2026</b></p>
+
+</body>
+</html>
